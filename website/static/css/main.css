@@ -289,7 +289,7 @@ table td {
 }
 
 blockquote {
-  color: var(--ifm-blockquote-color);
+  color: #6a737d;
   font-size: 16px;
   margin: 0;
   margin-bottom: 16px;
@@ -469,9 +469,9 @@ h4:hover .hash-link {
 }
 
 /* Blockquotes */
-blockquote {
-  background-color: var(--ifm-color-emphasis-100);
-  border-left: 8px solid var(--ifm-blockquote-border-color);
+html blockquote {
+  background-color: rgba(255, 229, 100, 0.3);
+  border-left: 8px solid #ffe564;
   padding: 15px 30px 15px 15px;
 }
 

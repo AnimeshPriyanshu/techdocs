@@ -35,6 +35,9 @@ html[data-theme='dark'] {
   --ifm-font-color-base: #e3e8f0;
   --ifm-heading-color: #ffffff;
   --ifm-link-color: #1cdada;
+  --ifm-link-hover-color: #36e5e5;
+  --ifm-blockquote-color: #c8d0e0;
+  --ifm-blockquote-border-color: #19C6C6;
   --ifm-menu-color: #c8d0e0;
   --ifm-menu-color-active: #1cdada;
   --ifm-toc-link-color: #c8d0e0;
@@ -46,12 +49,18 @@ html[data-theme='dark'] {
 }
 
 /* Force dark‑mode overrides for hardcoded colours in static/css/main.css */
-[data-theme='dark'] a {
-  color: #1cdada;
+[data-theme='dark'] .markdown a:not(.button) {
+  color: var(--ifm-link-color);
 }
 
-[data-theme='dark'] a:hover {
-  color: #36e5e5;
+[data-theme='dark'] .markdown a:not(.button):hover {
+  color: var(--ifm-link-hover-color);
+}
+
+[data-theme='dark'] blockquote {
+  color: var(--ifm-blockquote-color);
+  background-color: var(--ifm-background-surface-color);
+  border-left-color: var(--ifm-blockquote-border-color);
 }
 
 [data-theme='dark'] h1,
@@ -76,9 +85,9 @@ html[data-theme='dark'] {
   border-color: rgba(255,255,255,0.1);
 }
 
-[data-theme='dark'] code {
-  background-color: rgba(255,255,255,0.08);
-  color: #e3e8f0;
+[data-theme='dark'] :not(pre) > code {
+  background-color: var(--ifm-code-background);
+  color: var(--ifm-font-color-base);
 }
 
 [data-theme='dark'] hr {
